@@ -2,7 +2,7 @@ const tbody = document.getElementById("data-siswa");
 
 // mapping ID kelas → nama kelas (contoh)
 const classMap = {
-  "5fd01639-866b-48d0-b4a8-aefb67791964": "XI-C1"
+  "ab4a8bb3-0ac3-4c11-a74f-3db1a227c512": "XI-C1"
 };
 
 // fungsi bantu: kapitalisasi nama
@@ -42,4 +42,5 @@ fetch("students_rows.json")
       </tr>
     `;
   });
+
 
